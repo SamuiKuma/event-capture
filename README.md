@@ -41,8 +41,8 @@ flowchart LR
 | --- | --- | --- |
 | A weekday resolves to a past date | "sunday brunch 10am" sent on a Tuesday came back as last Sunday | Validation rejects it with "That time is already past". The prompt now includes the next seven dates. [TODO: confirm the fix passes your test] |
 | The model returns malformed JSON | The reply can't be parsed | A try/catch in the Code node replies "couldn't read this" instead of crashing |
-| The tunnel address changes | Telegram stops delivering messages after a restart | Update `WEBHOOK_URL` in `.env`, run `docker compose up -d`, and republish the workflow. [TODO: delete this row if it didn't happen to you] |
-| The same Confirm button is pressed twice | A duplicate calendar event | [TODO: describe how you handled it, or move this to the roadmap] |
+| The tunnel address changes | Telegram stops delivering messages after a restart | Update `WEBHOOK_URL` in `.env`, run `docker compose up -d`, and republish the workflow. |
+
 
 ## Setup
 
@@ -90,7 +90,7 @@ n8n reaches Ollama at `http://host.docker.internal:11434`. On Linux, add `extra_
 ## Security
 
 - No secrets are stored in this repo. `.env` is git-ignored, and n8n keeps credentials in its own database, not in the exported workflow.
-- [TODO: if you restricted the Telegram Trigger to your own chat ID, say so here. If not, do it before you publish, then keep this line.]
+
 
 ## Limitations
 
