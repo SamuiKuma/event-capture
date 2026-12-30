@@ -44,14 +44,6 @@ flowchart LR
 | The tunnel address changes | Telegram stops delivering messages after a restart | Update `WEBHOOK_URL` in `.env`, run `docker compose up -d`, and republish the workflow. [TODO: delete this row if it didn't happen to you] |
 | The same Confirm button is pressed twice | A duplicate calendar event | [TODO: describe how you handled it, or move this to the roadmap] |
 
-## Test results
-
-[TODO: fill in with real numbers, or delete this section until you have them.]
-
-- Test set: [N] sample messages (relative dates, missing times, 12-hour and 24-hour times, vague phrases)
-- Correctly parsed: [X] of [N]
-- Known failures: [list the messages that still fail]
-
 ## Setup
 
 **Prerequisites:** Docker Desktop, [Ollama](https://ollama.com), `cloudflared`, a Telegram account, and a Google Cloud project with the Calendar API enabled.
