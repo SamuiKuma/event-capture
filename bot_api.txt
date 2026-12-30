@@ -1,0 +1,8 @@
+tg bot api: 8808421466:AAFj2XQAr2_hnx6dJezxZx5A1txSms5gn_Q
+
+cloudflare prompt: cloudflared tunnel --url http://localhost:5678
+
+cloudflare url : https://researchers-mini-consensus-commercial.trycloudflare.com
+
+
+ollama run mistral-nemo:12b
